@@ -44,7 +44,7 @@ Computer Science Student | Linux Enthusiast | Developer
 
 <img
 src="./sachhin_linux_penguin_pirate_ship_fixed.gif"
-width="125%"
+width="160%"
 alt="Sachin's Linux Pirate Ship"
 />
 
