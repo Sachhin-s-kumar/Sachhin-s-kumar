@@ -13,7 +13,7 @@
 
 <p align="center">
   <img
-    src="./hms_victory_smooth_cannons.gif"
+    src="./hms_victory_smooth_cannons_optimized.gif"
     width="100%"
     alt="HMS Victory sailing and firing cannons"
   >
