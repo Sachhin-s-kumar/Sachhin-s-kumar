@@ -40,7 +40,7 @@ Computer Science Student | Linux Enthusiast | Developer
 
 </td>
 
-<td width="45%" align="right" valign="middle" frame="void">
+<td width="65%" align="right" valign="middle" frame="void">
 
 <img
 src="./sachhin_linux_penguin_pirate_ship_fixed.gif"
