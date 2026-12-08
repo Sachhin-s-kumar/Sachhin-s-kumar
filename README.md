@@ -1,9 +1,15 @@
 
+<!-- ================= PIRATE SHIP ================= -->
+
 <p align="center">
-  <img src="./sachhin_linux_penguin_pirate_ship_fixed.gif"
-       width="50%"
-       alt="Sachin's Linux pirate ship">
+  <img
+    src="https://raw.githubusercontent.com/Sachhin-s-kumar/Sachhin-s-kumar/main/sachhin_linux_penguin_pirate_ship.gif"
+    width="50%"
+    alt="Sachin's Linux Pirate Ship"
+  >
 </p>
+
+<!-- ================= INTRO ================= -->
 
 <h1 align="center">Hi there, I'm Sachin 👋</h1>
 
@@ -11,9 +17,11 @@
   Computer Science Student | Linux Enthusiast | Developer
 </p>
 
-<hr>
+<br>
 
-<h3>Tech Stack</h3>
+<!-- ================= TECH STACK ================= -->
+
+<h2>Tech Stack</h2>
 
 <p>
   <code>C</code>
@@ -26,15 +34,24 @@
   <code>GitHub</code>
 </p>
 
-<h3>Projects</h3>
+<br>
+
+<!-- ================= PROJECTS ================= -->
+
+<h2>Projects</h2>
 
 <ul>
   <li><b>AiRM</b> — AI Resource Manager</li>
   <li><b>TOUCH TO CROSS</b></li>
   <li><b>RESCUELOOP-AI</b></li>
+  <li><b>ApnaParivar</b> — Family Tree DApp</li>
+  <li><b>Mirage Fort</b> — Cybersecurity Framework</li>
 </ul>
 
+<br>
 <hr>
+
+<!-- ================= FOOTER ================= -->
 
 <p align="center">
   <i>Fair winds and following seas. 🏴‍☠️</i>
