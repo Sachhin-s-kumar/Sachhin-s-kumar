@@ -13,9 +13,9 @@
 
 <p align="center">
   <img
-    src="./hms_victory_slow_cannon_loop_520ms.gif"
+    src="./hms_victory_smooth_cannons.gif"
     width="100%"
-    alt="HMS Victory sailing with Linux Tux flag"
+    alt="HMS Victory sailing and firing cannons"
   >
 </p>
 
