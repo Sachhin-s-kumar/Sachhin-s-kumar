@@ -1,23 +1,17 @@
 
-<!-- ================= PIRATE SHIP ================= -->
+<!-- ================= PROFILE LAYOUT ================= -->
 
-<h1 align="center">Hi there, I'm Sachin 👋</h1>
-<p align="center">
+<table>
+<tr>
+<td width="60%" valign="middle">
+
+<h1>Hi there, I'm Sachin 👋</h1>
+
+<p>
   Computer Science Student | Linux Enthusiast | Developer
 </p>
 
 <br>
-
-<p align="center">
-  <img
-    src="sachhin_linux_penguin_pirate_ship_fixed.gif"
-    width="80%"
-    alt="Sachin's Linux Pirate Ship"
-    
-  >
-</p>
-
-<!-- ================= INTRO ================= -->
 
 <!-- ================= TECH STACK ================= -->
 
@@ -47,6 +41,22 @@
   <li><b>ApnaParivar</b> — Family Tree DApp</li>
   <li><b>Mirage Fort</b> — Cybersecurity Framework</li>
 </ul>
+
+</td>
+
+<!-- ================= PIRATE SHIP ================= -->
+
+<td width="40%" align="right" valign="middle">
+
+<img
+  src="./sachhin_linux_penguin_pirate_ship_fixed.gif"
+  width="100%"
+  alt="Sachin's Linux Pirate Ship"
+/>
+
+</td>
+</tr>
+</table>
 
 <br>
 <hr>
