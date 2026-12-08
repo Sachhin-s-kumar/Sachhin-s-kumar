@@ -1,57 +1,51 @@
 
-<!-- ================= TWO-COLUMN PROFILE ================= -->
+<!-- ================= INTRO ================= -->
 
-<table border="0" frame="void" rules="none" width="100%" cellspacing="0" cellpadding="0">
-<tr>
-<td width="55%" valign="middle" frame="void">
+<h1 align="center">Hi there, I'm Sachin 👋</h1>
 
-<h1>Hi there, I'm Sachin 👋</h1>
-
-<p>
-Computer Science Student | Linux Enthusiast | Developer
+<p align="center">
+  Computer Science Student | Linux Enthusiast | Developer
 </p>
 
-<br>
+<!-- ================= ANIMATED SHIP ================= -->
+
+<p align="center">
+  <img
+    src="./hms_victory_tux_sailing_strip.gif"
+    width="100%"
+    alt="HMS Victory inspired Linux pirate ship sailing"
+  >
+</p>
+
+<!-- ================= TECH STACK ================= -->
 
 <h2>Tech Stack</h2>
 
 <p>
-<code>C</code>
-<code>Java</code>
-<code>Rust</code>
-<code>SQL</code>
-<code>Linux</code>
-<code>Fedora</code>
-<code>Git</code>
-<code>GitHub</code>
+  <code>C</code>
+  <code>Python</code>
+  <code>Rust</code>
+  <code>SQL</code>
+  <code>Linux</code>
+  <code>Fedora</code>
+  <code>Git</code>
+  <code>GitHub</code>
 </p>
 
-<br>
+<!-- ================= PROJECTS ================= -->
 
 <h2>Projects</h2>
 
 <ul>
-<li><b>AiRM</b> — AI Resource Manager</li>
-<li><b>TOUCH TO CROSS</b></li>
-<li><b>RESCUELOOP-AI</b></li>
-<li><b>ApnaParivar</b> — Family Tree DApp</li>
-<li><b>Mirage Fort</b> — Cybersecurity Framework</li>
+  <li><b>AiRM</b> — AI Resource Manager</li>
+  <li><b>TOUCH TO CROSS</b></li>
+  <li><b>RESCUELOOP-AI</b></li>
+  <li><b>ApnaParivar</b> — Family Tree DApp</li>
+  <li><b>Mirage Fort</b> — Cybersecurity Framework</li>
 </ul>
 
-</td>
-
-<td width="65%" align="right" valign="middle" frame="void">
-
-<img
-src="./sachhin_linux_penguin_pirate_ship_fixed.gif"
-width="230%"
-alt="Sachin's Linux Pirate Ship"
-/>
-
-</td>
-</tr>
-</table>
+<!-- ================= FOOTER ================= -->
 
 <p align="center">
-<i>Fair winds and following seas. 🏴‍☠️</i>
+  <i>Fair winds and following seas. 🏴‍☠️</i>
 </p>
