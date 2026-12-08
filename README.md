@@ -9,11 +9,13 @@
 
 <!-- ================= ANIMATED SHIP ================= -->
 
+<!-- ================= HMS VICTORY ================= -->
+
 <p align="center">
   <img
-    src="./hms_victory_tux_sailing_strip.gif"
+    src="./hms_victory_slow_cannon_loop_520ms.gif"
     width="100%"
-    alt="HMS Victory inspired Linux pirate ship sailing"
+    alt="HMS Victory sailing with Linux Tux flag"
   >
 </p>
 
