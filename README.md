@@ -25,7 +25,7 @@
 
 <p>
   <code>C</code>
-  <code>Python</code>
+  <code>Java</code>
   <code>Rust</code>
   <code>SQL</code>
   <code>Linux</code>
