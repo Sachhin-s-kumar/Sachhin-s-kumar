@@ -3,7 +3,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/Sachhin-s-kumar/Sachhin-s-kumar/main/sachhin_linux_penguin_pirate_ship.gif"
+    src="sachhin_linux_penguin_pirate_ship_fixed.gif"
     width="300"
     alt="Sachin's Linux Pirate Ship"
     
