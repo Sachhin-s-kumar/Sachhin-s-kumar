@@ -1,24 +1,23 @@
 
 <!-- ================= PIRATE SHIP ================= -->
 
+<h1 align="center">Hi there, I'm Sachin 👋</h1>
+<p align="center">
+  Computer Science Student | Linux Enthusiast | Developer
+</p>
+
+<br>
+
 <p align="center">
   <img
     src="sachhin_linux_penguin_pirate_ship_fixed.gif"
-    width="100%"
+    width="80%"
     alt="Sachin's Linux Pirate Ship"
     
   >
 </p>
 
 <!-- ================= INTRO ================= -->
-
-<h1 align="center">Hi there, I'm Sachin 👋</h1>
-
-<p align="center">
-  Computer Science Student | Linux Enthusiast | Developer
-</p>
-
-<br>
 
 <!-- ================= TECH STACK ================= -->
 
