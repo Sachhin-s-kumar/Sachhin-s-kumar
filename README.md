@@ -1,10 +1,13 @@
-&#x20;\<p align="center">   \<img src="./sachhin_linux_penguin_pirate_ship.gif" width="50%" alt="Sachhin's Linux pirate ship"> \</p>
 
-\<h1 align="center">Hi there, I'm Sachin 👋\</h1>
+<p align="center">
+  <img src="./sachhin_linux_penguin_pirate_ship.gif" width="50%" alt="Sachin's Linux pirate ship">
+</p>
 
-\<p align="center">
-&#x20; Computer Science Student | Linux Enthusiast | Developer
-\</p>
+<h1 align="center">Hi there, I'm Sachin 👋</h1>
+
+<p align="center">
+  Computer Science Student | Linux Enthusiast | Developer
+</p>
 
 ---
 
@@ -22,6 +25,6 @@
 
 ---
 
-\<p align="center">
-&#x20; \<i>Fair winds and following seas. 🏴‍☠️\</i>
-\</p>
+<p align="center">
+  <i>Fair winds and following seas. 🏴‍☠️</i>
+</p>
