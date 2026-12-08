@@ -4,7 +4,7 @@
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/Sachhin-s-kumar/Sachhin-s-kumar/main/sachhin_linux_penguin_pirate_ship.gif"
-    width="20%"
+    width="80%"
     alt="Sachin's Linux Pirate Ship"
   >
 </p>
